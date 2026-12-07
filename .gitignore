@@ -1,0 +1,44 @@
+# Privado: no se publica en GitHub (M5, 2026-12-07). Queda solo en esta PC.
+# - El plan funcional y técnico, con sus fuentes de terceros.
+/plan/
+# - La metodología de Claude Code: instrucciones, agentes, skills, guardas y memorias.
+/CLAUDE.md
+/CLAUDE.local.md
+/.claude/
+# - Los documentos internos (ADR, board, journal, preguntas, especificaciones, informes, normativa).
+#   Solo docs/user/ es público.
+/docs/*
+!/docs/user/
+
+# Secretos: nunca en git.
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+*.key
+/secrets/
+
+# Rust
+/target/
+
+# Node / interfaz
+node_modules/
+/web/dist/
+.vite/
+coverage/
+
+# Tauri
+/apps/desktop/src-tauri/target/
+/apps/desktop/src-tauri/gen/
+
+# Verificación y pruebas
+/.verify/
+*.log
+*.snap.new
+
+# Sistema
+.DS_Store
+Thumbs.db
+__pycache__/
